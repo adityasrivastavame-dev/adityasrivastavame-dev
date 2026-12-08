@@ -1,25 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="490" height="380" viewBox="0 0 490 380">
   <style>
-    .bg { fill: #0d1117; stroke: #21262d; stroke-width: 1; }
-    .bar { fill: #161b22; }
-    .title { fill: #58a6ff; font: 700 14px ui-monospace, monospace; }
-    .sep { stroke: #30363d; stroke-width: 1; }
-    .key { fill: #7ee787; font: 700 13px ui-monospace, monospace; }
-    .val { fill: #c9d1d9; font: 400 13px ui-monospace, monospace; }
-    .row { opacity: 0; animation: slideIn 0.35s ease forwards; }
+    .bg { fill: #050505; }
+    .prompt { fill: #39d353; font: 700 13px ui-monospace, monospace; }
+    .cmd { fill: #e6edf3; font: 700 13px ui-monospace, monospace; }
+    .sub { fill: #30363d; font: 12px ui-monospace, monospace; }
+    .key { fill: #39d353; font: 700 12.5px ui-monospace, monospace; }
+    .sep-dot { fill: #484f58; font: 12.5px ui-monospace, monospace; }
+    .val { fill: #c9d1d9; font: 400 12.5px ui-monospace, monospace; }
+    .row { opacity: 0; animation: slideIn 0.3s ease forwards; }
     .row-static { opacity: 1; }
     @keyframes slideIn {
-      from { opacity: 0; transform: translateX(-8px); }
+      from { opacity: 0; transform: translateX(-6px); }
       to   { opacity: 1; transform: translateX(0); }
     }
   </style>
-  <rect width="100%" height="100%" rx="8" class="bg" />
-  <rect width="100%" height="32" rx="8" class="bar" />
-  <circle cx="18" cy="16" r="5" fill="#ff5f56" />
-  <circle cx="36" cy="16" r="5" fill="#ffbd2e" />
-  <circle cx="54" cy="16" r="5" fill="#27c93f" />
-  <text x="24" y="60" class="title">aditya@github</text>
-  <line x1="24" y1="70" x2="466" y2="70" class="sep" />
-  <g class="row" style="animation-delay:0.15s"><text x="24" y="95" class="key">Now</text><text x="135" y="95" class="val">Building cool things with code</text></g><g class="row" style="animation-delay:0.29s"><text x="24" y="139" class="key">Prev</text><text x="135" y="139" class="val">Developer &amp; Student</text></g><g class="row" style="animation-delay:0.43s"><text x="24" y="183" class="key">Stack</text><text x="135" y="183" class="val">Python · JavaScript · SQL</text></g><g class="row" style="animation-delay:0.57s"><text x="24" y="227" class="key">Highlights</text><text x="135" y="227" class="val">Open-source &amp; Hackathons</text></g>
-  <rect x="24" y="334" width="20" height="14" rx="2" fill="#ff5555" /><rect x="52" y="334" width="20" height="14" rx="2" fill="#50fa7b" /><rect x="80" y="334" width="20" height="14" rx="2" fill="#f1fa8c" /><rect x="108" y="334" width="20" height="14" rx="2" fill="#bd93f9" /><rect x="136" y="334" width="20" height="14" rx="2" fill="#ff79c6" /><rect x="164" y="334" width="20" height="14" rx="2" fill="#8be9fd" />
+  <rect width="100%" height="100%" rx="6" class="bg" />
+  <text x="24" y="38" class="prompt">aditya@github</text>
+  <text x="135" y="38" class="cmd">~ $ neofetch</text>
+  <text x="24" y="58" class="sub">──────────────────────────────────────────</text>
+  <g class="row" style="animation-delay:0.12s"><text x="24" y="92" class="key">Now</text><text x="112" y="92" class="sep-dot">:</text><text x="128" y="92" class="val">Computer Engineering · Building AI &amp; web apps</text></g><g class="row" style="animation-delay:0.22s"><text x="24" y="124" class="key">Focus</text><text x="112" y="124" class="sep-dot">:</text><text x="128" y="124" class="val">Product Architecture · UI/UX · AI Systems</text></g><g class="row" style="animation-delay:0.32s"><text x="24" y="156" class="key">Stack</text><text x="112" y="156" class="sep-dot">:</text><text x="128" y="156" class="val">Python · JavaScript · SQL · Git</text></g><g class="row" style="animation-delay:0.42s"><text x="24" y="188" class="key">Location</text><text x="112" y="188" class="sep-dot">:</text><text x="128" y="188" class="val">Italy (UTC+1)</text></g><g class="row" style="animation-delay:0.52s"><text x="24" y="220" class="key">Status</text><text x="112" y="220" class="sep-dot">:</text><text x="128" y="220" class="val">Last time I was conscious, I was learning ;)</text></g><g class="row" style="animation-delay:0.62s"><text x="24" y="252" class="key">X</text><text x="112" y="252" class="sep-dot">:</text><text x="128" y="252" class="val">@AdityaSri_me</text></g><g class="row" style="animation-delay:0.72s"><text x="24" y="284" class="key">Email</text><text x="112" y="284" class="sep-dot">:</text><text x="128" y="284" class="val">adityasrivastava.me@gmail.com</text></g>
+  <rect x="24" y="338" width="20" height="12" rx="2" fill="#161b22" /><rect x="50" y="338" width="20" height="12" rx="2" fill="#0e4429" /><rect x="76" y="338" width="20" height="12" rx="2" fill="#006d32" /><rect x="102" y="338" width="20" height="12" rx="2" fill="#26a641" /><rect x="128" y="338" width="20" height="12" rx="2" fill="#39d353" /><rect x="154" y="338" width="20" height="12" rx="2" fill="#69f0a0" />
 </svg>

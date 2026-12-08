@@ -18,7 +18,7 @@ for r in range(ROWS):
 char_w, line_h, pad = 3.5, 6.8, 10
 width = int(COLS * char_w + pad * 2)
 height = int(ROWS * line_h + pad * 2)
-row_dur, stagger = 0.09, 0.045
+row_dur, stagger = 0.08, 0.04
 
 defs, body = [], []
 for i, line in enumerate(lines):
@@ -38,8 +38,8 @@ for i, line in enumerate(lines):
         f'{escape(line)}</text>'
     )
     body.append(
-        f'<rect x="{pad}" y="{y - line_h + 1:.1f}" width="4" height="{line_h - 1:.1f}" '
-        f'fill="#c9d1d9" opacity="0">'
+        f'<rect x="{pad}" y="{y - line_h + 1:.1f}" width="3.5" height="{line_h - 1:.1f}" '
+        f'fill="#e6edf3" opacity="0">'
         f'<set attributeName="opacity" to="1" begin="{begin}s" dur="{row_dur}s" />'
         f'<animate attributeName="x" from="{pad}" to="{pad + full_w:.1f}" '
         f'begin="{begin}s" dur="{row_dur}s" fill="freeze" />'
@@ -48,16 +48,16 @@ for i, line in enumerate(lines):
 
 svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">
   <style>
-    .bg {{ fill: #0d1117; }}
+    .bg {{ fill: #050505; }}
     .ascii {{
-      fill: #c9d1d9;
+      fill: #d0d7de;
       font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
       font-size: 5.8px;
       white-space: pre;
     }}
   </style>
   <defs>{''.join(defs)}</defs>
-  <rect width="100%" height="100%" rx="8" class="bg" />
+  <rect width="100%" height="100%" rx="6" class="bg" />
   {''.join(body)}
 </svg>"""
 
