@@ -1,8 +1,8 @@
 {
   "username": "adityasrivastavame-dev",
-  "total": 61,
-  "current_streak": 9,
-  "longest_streak": 9,
+  "total": 62,
+  "current_streak": 10,
+  "longest_streak": 10,
   "best_day": {
     "date": "2026-12-08",
     "count": 9,
@@ -21,7 +21,7 @@
     "2026-09": 0,
     "2026-10": 3,
     "2026-11": 1,
-    "2026-12": 39
+    "2026-12": 40
   },
   "days": [
     {
@@ -1866,6 +1866,11 @@
     },
     {
       "date": "2026-12-24",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-25",
       "count": 0,
       "level": 0
     }
