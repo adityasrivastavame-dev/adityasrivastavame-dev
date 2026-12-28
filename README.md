@@ -1,30 +1,57 @@
-<a href="https://susnpc.vercel.app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/imperia-evening.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/imperia-morning.svg">
-    <img width="100%" src="./assets/imperia-evening.svg" alt="Aditya Srivastava — a pixel-art bus stops on the Imperia seafront. Open SusNpc.">
-  </picture>
-</a>
+<img src="./assets/personal-index.svg" width="860" alt="Aditya Srivastava — Computer Engineering, Italy" />
 
-I study computer engineering in Italy. I like filmmaking, maps, and knowing whether I’ve missed the bus.
+I'm a computer engineering student in Italy. I build software, experiment with AI and care about how products look, feel and work. Outside code, I'm interested in filmmaking.
 
-### One square, two names
+[Email](mailto:adityasrivastava.me@gmail.com) &nbsp; / &nbsp; [X](https://x.com/AdityaSri_me)
 
-In Imperia, people call it *Piazza Dante*. The bus timetable calls it *Largo Nannollo Piana*.
+---
 
-I’m building **[SusNpc](https://susnpc.vercel.app)** so you can search for either. It maps 76 bus lines along the streets they actually take, and riders can share alerts that disappear after 30 minutes.
+### 01 / Workbench
 
-[Plan a trip ↗](https://susnpc.vercel.app) &nbsp; · &nbsp; [Read the code](https://github.com/adityasrivastavame-dev/SusNpc)
+<sub>SELECTED PROJECTS · SOURCE CODE & EXPERIMENTS</sub>
+
+| Index | Project | Notes |
+| :--- | :--- | :--- |
+| 01 | **[SusNpc](https://github.com/adityasrivastavame-dev/SusNpc)** | Public transit for Imperia. Road-accurate routes, local search and rider alerts. [Live app ↗](https://susnpc.vercel.app) |
+| 02 | **[denseinfo](https://github.com/adityasrivastavame-dev/denseinfo)** | AI-assisted clinical document summarization and post-discharge follow-up. |
+| 03 | **[epoch-78](https://github.com/adityasrivastavame-dev/epoch-78)** | Experiments with data structures and concurrent programming in Java. |
+
+[Browse all repositories ↗](https://github.com/adityasrivastavame-dev?tab=repositories)
+
+### 02 / Tools & interests
+
+| | |
+| :--- | :--- |
+| Languages | `Python` · `JavaScript` · `Java` · `SQL` |
+| Engineering | Web applications · Data structures · Concurrent systems |
+| Product | UI/UX · Product architecture · AI applications |
+| Tools | Git |
+
+### 03 / The work in between
+
+<sub>DEVELOPMENT ACTIVITY · UPDATED AUTOMATICALLY</sub>
+
+<img src="./contrib-heatmap.svg" width="860" alt="GitHub contribution history and activity statistics" />
 
 <details>
-<summary>Behind the postcard</summary>
+<summary>04 / Marginalia — a little more about me</summary>
 
-The little bus is the same number 22 you’ll find in [the app’s coastal scene](https://github.com/adityasrivastavame-dev/SusNpc/blob/main/js/riviera.js). Watch the passenger at the stop as it pulls in.
+<br>
 
-[Morning](./assets/imperia-morning.svg) &nbsp; · &nbsp; [Evening](./assets/imperia-evening.svg)
+I like the intersection of software and visual storytelling. I'm as curious about the way a film is put together as I am about the way an application is built.
+
+Last time I was conscious, I was learning ;)
+
+<sub>From the sketchbook: an animated study of the Italian coast.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/imperia-evening.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/imperia-morning.svg">
+  <img src="./assets/imperia-evening.svg" width="480" alt="Animated pixel-art sketch of Imperia" />
+</picture>
 
 </details>
 
 ---
 
-[Email](mailto:adityasrivastava.me@gmail.com) &nbsp; · &nbsp; [@AdityaSri_me](https://x.com/AdityaSri_me)
+<sub>AS / Personal index &nbsp; · &nbsp; A work in progress.</sub>
