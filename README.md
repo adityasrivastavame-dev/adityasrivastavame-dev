@@ -1,28 +1,30 @@
-<div align="center">
-  <img src="./assets/profile-header.svg" alt="Aditya Srivastava — Computer Engineering, Software, Product Design and AI Systems" width="860" />
-</div>
+<a href="https://susnpc.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/imperia-evening.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/imperia-morning.svg">
+    <img width="100%" src="./assets/imperia-evening.svg" alt="Aditya Srivastava — a pixel-art bus stops on the Imperia seafront. Open SusNpc.">
+  </picture>
+</a>
 
-I build software with an interest in the intersection of **engineering, product design and artificial intelligence**. Currently exploring ways to turn complex systems into intuitive, useful products.
+I study computer engineering in Italy. I like filmmaking, maps, and knowing whether I’ve missed the bus.
 
-Based in Italy · [Email](mailto:adityasrivastava.me@gmail.com) · [X / Twitter](https://x.com/AdityaSri_me)
+### One square, two names
 
-## Selected work
+In Imperia, people call it *Piazza Dante*. The bus timetable calls it *Largo Nannollo Piana*.
 
-| Project | What it does |
-| :--- | :--- |
-| **[SusNpc](https://github.com/adityasrivastavame-dev/SusNpc)** | A mobile-first transit PWA for Imperia, combining road-accurate bus routes, local search and real-time rider alerts. [Live app ↗](https://susnpc.vercel.app) |
-| **[denseinfo](https://github.com/adityasrivastavame-dev/denseinfo)** | AI-assisted clinical document summarization and post-discharge patient follow-up. |
-| **[epoch-78](https://github.com/adityasrivastavame-dev/epoch-78)** | Experiments in data structures and concurrent systems using Java. |
+I’m building **[SusNpc](https://susnpc.vercel.app)** so you can search for either. It maps 76 bus lines along the streets they actually take, and riders can share alerts that disappear after 30 minutes.
 
-## Technical interests
+[Plan a trip ↗](https://susnpc.vercel.app) &nbsp; · &nbsp; [Read the code](https://github.com/adityasrivastavame-dev/SusNpc)
 
-- **Languages:** Python · JavaScript · Java · SQL
-- **Product engineering:** Web applications · UI/UX · Product architecture
-- **Systems:** AI applications · Data structures · Concurrent programming
-- **Version control:** Git
+<details>
+<summary>Behind the postcard</summary>
 
-## Development activity
+The little bus is the same number 22 you’ll find in [the app’s coastal scene](https://github.com/adityasrivastavame-dev/SusNpc/blob/main/js/riviera.js). Watch the passenger at the stop as it pulls in.
 
-<img src="./contrib-heatmap.svg" alt="GitHub contributions over the past year, including contribution count and streaks" width="860" />
+[Morning](./assets/imperia-morning.svg) &nbsp; · &nbsp; [Evening](./assets/imperia-evening.svg)
 
-<sub>Automatically updated from GitHub contribution data.</sub>
+</details>
+
+---
+
+[Email](mailto:adityasrivastava.me@gmail.com) &nbsp; · &nbsp; [@AdityaSri_me](https://x.com/AdityaSri_me)
