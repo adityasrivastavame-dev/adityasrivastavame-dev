@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="236" viewBox="0 0 860 236" role="img" aria-labelledby="title">
+  <title id="title">Aditya Srivastava — Computer Engineering</title>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#101923"/>
+      <stop offset="1" stop-color="#080D14"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#66D9E8" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#66D9E8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#92B7CB" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="858" height="234" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="860" height="236" fill="url(#background)"/>
+    <rect x="530" width="330" height="236" fill="url(#grid)"/>
+    <circle cx="710" cy="118" r="165" fill="url(#glow)"/>
+    <g fill="none" stroke="#8EC7D8">
+      <circle cx="710" cy="118" r="88" opacity=".20"/>
+      <circle cx="710" cy="118" r="64" opacity=".28" stroke-dasharray="2 7"/>
+      <circle cx="710" cy="118" r="110" opacity=".12"/>
+      <ellipse cx="710" cy="118" rx="121" ry="51" transform="rotate(-32 710 118)" opacity=".37"/>
+      <path d="M596 118h228M710 8v220" opacity=".14"/>
+      <path d="M677 143l33-60 33 60M688 125h44" stroke="#D7F1F4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="795" cy="65" r="4" fill="#75D7E8"/>
+    <circle cx="625" cy="171" r="2.5" fill="#75D7E8" opacity=".65"/>
+    <path d="M560 0v236" stroke="#A3C5D8" stroke-opacity=".08"/>
+    <rect x="32" y="33" width="4" height="18" rx="2" fill="#75D7E8"/>
+    <text x="46" y="46" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2.1" fill="#9BC5D3">COMPUTER ENGINEERING</text>
+    <text x="32" y="107" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" letter-spacing="-2.5" fill="#F1F5F8">Aditya</text>
+    <text x="32" y="165" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" letter-spacing="-2.5" fill="#F1F5F8">Srivastava.</text>
+    <path d="M32 195H528" stroke="#A3C5D8" stroke-opacity=".2"/>
+    <text x="32" y="215" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#9BACBA">Software · Product design · AI systems</text>
+  </g>
+  <rect x=".5" y=".5" width="859" height="235" rx="14" fill="none" stroke="#344653"/>
+</svg>
