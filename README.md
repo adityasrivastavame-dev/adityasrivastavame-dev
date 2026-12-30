@@ -1,6 +1,6 @@
 <img width="100%" src="./assets/exposure.svg" alt="Aditya Srivastava. A photographer under a night sky drawn from my GitHub activity.">
 
-<p align="center">I write code in Python and JavaScript. I cut video in DaVinci Resolve.</p>
+<p align="center">I write code in Python and JavaScript.</p>
 
 <p align="center"><a href="mailto:adityasrivastava.me@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://x.com/AdityaSri_me">@AdityaSri_me</a></p>
 
