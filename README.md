@@ -1,13 +1,16 @@
-<img src="./assets/identity-minimal.svg" width="100%" alt="Aditya Srivastava — Code, design and a little curiosity." />
+<img width="100%" src="./assets/exposure.svg" alt="Aditya Srivastava. A photographer under a night sky drawn from my GitHub activity.">
 
-<br />
+<p align="center">I write code in Python and JavaScript. I cut video in DaVinci Resolve.</p>
 
-**Python** &nbsp; / &nbsp; **JavaScript** &nbsp; / &nbsp; **Java** &nbsp; / &nbsp; **SQL** &nbsp; / &nbsp; **Git**
+<p align="center"><a href="mailto:adityasrivastava.me@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://x.com/AdityaSri_me">@AdityaSri_me</a></p>
 
-Web development · Interface design · AI
+<details>
+<summary>What’s in the sky?</summary>
 
-<br />
+Each trail is a day I contributed on GitHub. More contributions make a longer arc. The sky updates daily.
 
-<img src="./contrib-heatmap.svg" width="100%" alt="GitHub contribution history" />
+<img width="100%" src="./contrib-heatmap.svg" alt="Daily GitHub contributions over the past year, with current and longest streaks.">
 
-<sub>[Email](mailto:adityasrivastava.me@gmail.com) &nbsp; · &nbsp; [X](https://x.com/AdityaSri_me)</sub>
+[See how it’s drawn](./scripts/exposure.py)
+
+</details>
